@@ -1,14 +1,22 @@
 /**
- * DFS Website — Translations (EN default / ES)
+ * Dev From Scratch (DFS) — Translations (EN default / ES)
  */
 window.DFS_I18N = {
   en: {
-    meta_title: "Presents Box — Private Offline Gift Manager | DFS",
-    meta_description:
+    /* Meta */
+    home_meta_title: "Dev From Scratch (DFS) — Independent Android Apps",
+    home_meta_description:
+      "Dev From Scratch (DFS) builds small, honest, privacy-first Android apps designed to work offline—no ads, no accounts, no subscriptions.",
+    pb_meta_title: "Presents Box — Private Offline Gift Manager | Dev From Scratch",
+    pb_meta_description:
       "Presents Box by DFS is a private, 100% offline Android gift manager. One-time purchase with no ads, no accounts, and no data collection.",
-    privacy_meta_title: "Privacy Policy — Presents Box | DFS",
-    skip_to_content: "Skip to content",
+    privacy_meta_title: "Privacy Policy — Presents Box | Dev From Scratch (DFS)",
 
+    /* Global nav & controls */
+    skip_to_content: "Skip to content",
+    nav_apps: "Apps",
+    nav_about: "About",
+    nav_contact: "Contact",
     nav_features: "Features",
     nav_privacy: "Privacy",
     nav_support: "Support",
@@ -16,17 +24,75 @@ window.DFS_I18N = {
     theme_to_dark: "Switch to dark mode",
     theme_to_light: "Switch to light mode",
 
-    hero_eyebrow: "DFS · Android App",
-    hero_subtitle: "Private Offline Gift Manager",
-    hero_lead:
-      "Keep gift ideas, purchases, birthdays, and photos neatly organized on your device—with zero accounts, zero ads, and zero cloud.",
+    /* Shared badges & labels */
     badge_offline: "100% Offline",
     badge_no_ads: "No Ads",
     badge_one_time: "One-Time Purchase",
+    badge_privacy_first: "Privacy-First",
+    badge_no_subs: "No Subscriptions",
+    app_status_upcoming: "Coming soon",
+    app_status_live: "On Google Play",
     cta_coming_soon: "Coming soon on Google Play",
     cta_google_play: "Get it on Google Play",
-    cta_explore_features: "Explore features",
-    hero_feature_alt: "Presents Box feature graphic showing Idea, Bought, and Gifted badges",
+    view_app: "View app",
+    all_apps_back: "All DFS apps",
+
+    /* Home: Dev From Scratch persona */
+    home_eyebrow: "Independent Android Developer",
+    home_title: "Dev From Scratch",
+    home_lead:
+      "Small, honest Android apps built from scratch—private by default, offline whenever possible, and made to own without ads or subscriptions.",
+    home_cta_apps: "Explore apps",
+    home_cta_contact: "Get in touch",
+
+    /* Home: Apps showcase directory */
+    apps_eyebrow: "App Showcase",
+    apps_title: "Apps crafted for Google Play",
+    apps_lead:
+      "Each app gets its own dedicated page with full details, privacy information, and support.",
+    apps_filter_all: "All",
+    apps_filter_live: "Published",
+    apps_filter_upcoming: "Coming soon",
+    apps_featured_label: "Featured release",
+    apps_more_title: "Next app in development",
+    apps_more_desc:
+      "Dev From Scratch is built to keep growing. Every new Android app released on Google Play will be showcased right here.",
+    apps_privacy_link: "Privacy policy",
+
+    /* Home: About / Philosophy */
+    about_eyebrow: "About DFS",
+    about_title: "Built simply, with respect for your device",
+    about_lead:
+      "I started Dev From Scratch to build practical tools I actually want on my own phone—fast, calm, and completely under your control.",
+    pillar_1_title: "Built from scratch",
+    pillar_1_desc:
+      "Focused native Android utilities without bloat, heavy frameworks, or unnecessary permissions.",
+    pillar_2_title: "Private & offline-first",
+    pillar_2_desc:
+      "No user accounts, no tracking SDKs, and no external servers collecting your personal data.",
+    pillar_3_title: "Fair ownership",
+    pillar_3_desc:
+      "Simple one-time purchases on Google Play—no ads, no dark patterns, and no forced subscriptions.",
+
+    /* Home: Contact */
+    contact_eyebrow: "Contact",
+    contact_title: "Questions, app ideas, or feedback?",
+    contact_lead:
+      "Write directly to Dev From Scratch. Every message about current apps or future releases is read.",
+    contact_email_cta: "Email Dev From Scratch",
+    contact_copy_cta: "Copy email",
+    contact_copied: "Copied!",
+    home_mail_subject: "Dev From Scratch — Hello & Feedback",
+
+    /* Presents Box dedicated page */
+    pb_eyebrow: "DFS · Android App",
+    pb_subtitle: "Private Offline Gift Manager",
+    pb_card_summary:
+      "Organize gift ideas, purchases, birthdays, photos, and secret surprises strictly on your device.",
+    pb_lead:
+      "Keep gift ideas, purchases, birthdays, and photos neatly organized on your device—with zero accounts, zero ads, and zero cloud.",
+    pb_explore_features: "Explore features",
+    pb_feature_alt: "Presents Box feature graphic showing Idea, Bought, and Gifted badges",
 
     features_eyebrow: "Features",
     features_title: "Everything you need to remember great gifts",
@@ -71,18 +137,7 @@ window.DFS_I18N = {
     backup_mode_add: "Add new only",
     backup_mode_replace: "Replace all",
 
-    studio_eyebrow: "DFS Studio",
-    studio_title: "Independent, privacy-first Android apps",
-    studio_lead:
-      "Simple tools built to own once and use offline—no subscriptions, no noise.",
-    studio_current_badge: "v1.0.0",
-    studio_coming_title: "More apps in development",
-    studio_coming_desc:
-      "DFS is built to grow. New lightweight, offline-first Android utilities will appear here.",
-    app_presents_tagline: "Private Offline Gift Manager",
-    app_status_upcoming: "Coming soon",
-    app_status_live: "Available",
-
+    /* Presents Box Privacy & FAQ */
     privacy_eyebrow: "Privacy & FAQ",
     privacy_title: "Your gift lists stay on your phone",
     privacy_lead:
@@ -106,19 +161,22 @@ window.DFS_I18N = {
     faq_a4:
       "Export a local .zip backup from the app, transfer it to your new device however you prefer, and import it using Smart Merge, Add new only, or Replace all.",
 
+    /* Presents Box Support */
     support_eyebrow: "Support",
-    support_title: "Questions, ideas, or feedback?",
+    support_title: "Questions, ideas, or feedback about Presents Box?",
     support_lead:
       "Reach out directly to DFS. We read every email about Presents Box and future updates.",
     support_email_cta: "Email DFS Support",
-    support_copy_cta: "Copy email",
-    support_copied: "Copied!",
-    support_subject: "Presents Box v1.0.0 — Support & Feedback",
+    pb_mail_subject: "Presents Box v1.0.0 — Support & Feedback",
 
+    /* Footer */
     footer_privacy: "Privacy Policy",
-    footer_tagline: "Built for Android · 100% Offline",
+    footer_tagline_home: "Independent Android Studio",
+    footer_tagline_app: "Built for Android · 100% Offline",
 
-    privacy_back_home: "Back to home",
+    /* Privacy policy document */
+    privacy_back_home: "Back to DFS home",
+    privacy_back_app: "Back to Presents Box",
     privacy_page_title: "Privacy Policy — Presents Box",
     privacy_badge: "100% Offline · No Data Collection",
     privacy_meta_dev: "Developer:",
@@ -126,7 +184,7 @@ window.DFS_I18N = {
     privacy_meta_updated: "Last updated:",
     privacy_updated_date: "January 1, 2027",
     privacy_intro:
-      "<strong>Presents Box</strong> is a completely local, offline-first Android application created by <strong>DFS</strong>. Your privacy is fundamental to the app's design: we do not operate any backend servers and we do not collect, track, store, sell, or share any personal information.",
+      "<strong>Presents Box</strong> is a completely local, offline-first Android application created by <strong>DFS</strong> (Dev From Scratch). Your privacy is fundamental to the app's design: we do not operate any backend servers and we do not collect, track, store, sell, or share any personal information.",
     privacy_h1: "1. Data Storage",
     privacy_p1:
       "All data you create in Presents Box—including people folders, birthdays, gift details, secret gifts, notes, and photos—is stored strictly inside your device's internal app storage (SQLite database via Room and private app files directory).",
@@ -148,12 +206,20 @@ window.DFS_I18N = {
   },
 
   es: {
-    meta_title: "Presents Box — Gestor privado de regalos sin conexión | DFS",
-    meta_description:
+    /* Meta */
+    home_meta_title: "Dev From Scratch (DFS) — Apps Android independientes",
+    home_meta_description:
+      "Dev From Scratch (DFS) crea apps Android sencillas, honestas y privadas diseñadas para funcionar offline: sin anuncios, sin cuentas ni suscripciones.",
+    pb_meta_title: "Presents Box — Gestor privado de regalos sin conexión | Dev From Scratch",
+    pb_meta_description:
       "Presents Box de DFS es un gestor de regalos para Android privado y 100% offline. Pago único sin anuncios, sin cuentas y sin recopilación de datos.",
-    privacy_meta_title: "Política de Privacidad — Presents Box | DFS",
-    skip_to_content: "Saltar al contenido",
+    privacy_meta_title: "Política de Privacidad — Presents Box | Dev From Scratch (DFS)",
 
+    /* Global nav & controls */
+    skip_to_content: "Saltar al contenido",
+    nav_apps: "Apps",
+    nav_about: "Sobre DFS",
+    nav_contact: "Contacto",
     nav_features: "Funciones",
     nav_privacy: "Privacidad",
     nav_support: "Soporte",
@@ -161,17 +227,75 @@ window.DFS_I18N = {
     theme_to_dark: "Cambiar a modo oscuro",
     theme_to_light: "Cambiar a modo claro",
 
-    hero_eyebrow: "DFS · App Android",
-    hero_subtitle: "Private Offline Gift Manager",
-    hero_lead:
-      "Organiza ideas de regalo, compras, cumpleaños y fotos directamente en tu dispositivo: sin cuentas, sin anuncios y sin nube.",
+    /* Shared badges & labels */
     badge_offline: "100% Offline",
     badge_no_ads: "Sin Anuncios",
     badge_one_time: "Pago Único",
+    badge_privacy_first: "Privacidad primero",
+    badge_no_subs: "Sin suscripciones",
+    app_status_upcoming: "Próximamente",
+    app_status_live: "En Google Play",
     cta_coming_soon: "Próximamente en Google Play",
     cta_google_play: "Disponible en Google Play",
-    cta_explore_features: "Ver funciones",
-    hero_feature_alt: "Gráfico destacado de Presents Box mostrando las etiquetas Idea, Bought y Gifted",
+    view_app: "Ver app",
+    all_apps_back: "Todas las apps de DFS",
+
+    /* Home: Dev From Scratch persona */
+    home_eyebrow: "Desarrollador Android independiente",
+    home_title: "Dev From Scratch",
+    home_lead:
+      "Pequeñas apps Android creadas desde cero: privadas por defecto, offline siempre que es posible y hechas para ser tuyas, sin anuncios ni suscripciones.",
+    home_cta_apps: "Explorar apps",
+    home_cta_contact: "Contactar",
+
+    /* Home: Apps showcase directory */
+    apps_eyebrow: "Escaparate de apps",
+    apps_title: "Apps creadas para Google Play",
+    apps_lead:
+      "Cada app tiene su propia página dedicada con sus funciones, política de privacidad y soporte.",
+    apps_filter_all: "Todas",
+    apps_filter_live: "Publicadas",
+    apps_filter_upcoming: "Próximamente",
+    apps_featured_label: "Primer lanzamiento",
+    apps_more_title: "Próxima app en desarrollo",
+    apps_more_desc:
+      "Dev From Scratch está pensada para seguir creciendo. Cada nueva app publicada en Google Play tendrá su espacio aquí.",
+    apps_privacy_link: "Política de privacidad",
+
+    /* Home: About / Philosophy */
+    about_eyebrow: "Sobre DFS",
+    about_title: "Hechas de forma simple, respetando tu dispositivo",
+    about_lead:
+      "Creé Dev From Scratch para desarrollar herramientas prácticas que yo mismo quiero llevar en mi móvil: rápidas, limpias y totalmente bajo tu control.",
+    pillar_1_title: "Hechas desde cero",
+    pillar_1_desc:
+      "Utilidades nativas para Android enfocadas y ligeras, sin frameworks pesados ni permisos innecesarios.",
+    pillar_2_title: "Privadas y offline-first",
+    pillar_2_desc:
+      "Sin cuentas de usuario, sin SDKs de rastreo ni servidores externos recopilando tus datos personales.",
+    pillar_3_title: "Propiedad justa",
+    pillar_3_desc:
+      "Pago único claro en Google Play: sin publicidad, sin trucos y sin suscripciones forzadas.",
+
+    /* Home: Contact */
+    contact_eyebrow: "Contacto",
+    contact_title: "¿Dudas, ideas de apps o sugerencias?",
+    contact_lead:
+      "Escribe directamente a Dev From Scratch. Leo cada mensaje sobre las apps actuales y futuros proyectos.",
+    contact_email_cta: "Escribir a Dev From Scratch",
+    contact_copy_cta: "Copiar email",
+    contact_copied: "¡Copiado!",
+    home_mail_subject: "Dev From Scratch — Contacto y sugerencias",
+
+    /* Presents Box dedicated page */
+    pb_eyebrow: "DFS · App Android",
+    pb_subtitle: "Private Offline Gift Manager",
+    pb_card_summary:
+      "Organiza ideas de regalo, compras, cumpleaños, fotos y sorpresas secretas directamente en tu dispositivo.",
+    pb_lead:
+      "Organiza ideas de regalo, compras, cumpleaños y fotos directamente en tu dispositivo: sin cuentas, sin anuncios y sin nube.",
+    pb_explore_features: "Ver funciones",
+    pb_feature_alt: "Gráfico destacado de Presents Box mostrando las etiquetas Idea, Bought y Gifted",
 
     features_eyebrow: "Funciones",
     features_title: "Todo lo que necesitas para acertar con cada regalo",
@@ -216,18 +340,7 @@ window.DFS_I18N = {
     backup_mode_add: "Add new only",
     backup_mode_replace: "Replace all",
 
-    studio_eyebrow: "Estudio DFS",
-    studio_title: "Apps Android independientes centradas en la privacidad",
-    studio_lead:
-      "Herramientas sencillas de pago único y uso sin conexión: sin suscripciones ni ruido.",
-    studio_current_badge: "v1.0.0",
-    studio_coming_title: "Más apps en desarrollo",
-    studio_coming_desc:
-      "DFS está pensada para crecer. Aquí irán apareciendo nuevas utilidades ligeras y offline para Android.",
-    app_presents_tagline: "Private Offline Gift Manager",
-    app_status_upcoming: "Próximamente",
-    app_status_live: "Disponible",
-
+    /* Presents Box Privacy & FAQ */
     privacy_eyebrow: "Privacidad y FAQ",
     privacy_title: "Tus listas se quedan en tu móvil",
     privacy_lead:
@@ -251,19 +364,22 @@ window.DFS_I18N = {
     faq_a4:
       "Exporta una copia local .zip desde la app, pásala a tu nuevo móvil como prefieras e impórtala con Smart Merge, Add new only o Replace all.",
 
+    /* Presents Box Support */
     support_eyebrow: "Soporte",
-    support_title: "¿Dudas, ideas o comentarios?",
+    support_title: "¿Dudas, ideas o comentarios sobre Presents Box?",
     support_lead:
       "Escribe directamente a DFS. Leemos cada correo sobre Presents Box y futuras mejoras.",
     support_email_cta: "Escribir a soporte DFS",
-    support_copy_cta: "Copiar email",
-    support_copied: "¡Copiado!",
-    support_subject: "Presents Box v1.0.0 — Soporte y comentarios",
+    pb_mail_subject: "Presents Box v1.0.0 — Soporte y comentarios",
 
+    /* Footer */
     footer_privacy: "Política de privacidad",
-    footer_tagline: "Hecha para Android · 100% Offline",
+    footer_tagline_home: "Estudio Android independiente",
+    footer_tagline_app: "Hecha para Android · 100% Offline",
 
-    privacy_back_home: "Volver al inicio",
+    /* Privacy policy document */
+    privacy_back_home: "Volver a DFS",
+    privacy_back_app: "Volver a Presents Box",
     privacy_page_title: "Política de Privacidad — Presents Box",
     privacy_badge: "100% Sin Conexión · Sin Recopilación de Datos",
     privacy_meta_dev: "Desarrollador:",
@@ -271,7 +387,7 @@ window.DFS_I18N = {
     privacy_meta_updated: "Última actualización:",
     privacy_updated_date: "1 de enero de 2027",
     privacy_intro:
-      "<strong>Presents Box</strong> es una aplicación nativa para Android completamente local y sin conexión creada por <strong>DFS</strong>. Tu privacidad forma parte del diseño: no utilizamos servidores externos ni recopilamos, rastreamos, almacenamos, vendemos ni compartimos ningún dato personal.",
+      "<strong>Presents Box</strong> es una aplicación nativa para Android completamente local y sin conexión creada por <strong>DFS</strong> (Dev From Scratch). Tu privacidad forma parte del diseño: no utilizamos servidores externos ni recopilamos, rastreamos, almacenamos, vendemos ni compartimos ningún dato personal.",
     privacy_h1: "1. Almacenamiento de datos",
     privacy_p1:
       "Toda la información que creas en Presents Box —carpetas de personas, cumpleaños, detalles de regalos, regalos secretos, notas y fotos— se guarda exclusivamente en el almacenamiento privado interno de tu dispositivo (base de datos SQLite mediante Room y directorio privado de archivos).",
